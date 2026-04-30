@@ -10,7 +10,7 @@ EpiBiome predicts epigenetic pace of aging (DunedinPACE) and epigenetic clock ac
 
 ### Citation
 
-> Kunihiro B, et al. *Machine learning reveals specific taxonomic signatures associated with the epigenetic pace of aging (DunedinPACE)*. *Scientific Reports* (in review).
+> Kunihiro B, et al. *Gut microbiome signatures associate with DNA methylation–based biological aging*. *Scientific Reports* (in review).
 
 This entry will be updated with a full citation and DOI upon acceptance.
 
